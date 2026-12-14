@@ -1,0 +1,19 @@
+[package]
+name = "lattis-vault"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Post-quantum hybrid treasury smart account (CAP-0087 ML-DSA-65, CAP-0084 W-address muxed routing, CAP-0088 ms timestamps) for Stellar Protocol 30"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+soroban-sdk = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+ed25519-dalek = { version = "2", features = ["rand_core"] }
+fips204 = "0.4"
+rand = "0.8"
+stellar-strkey = "1.0.0"

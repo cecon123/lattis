@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #F6F5F1;
+  --color-surface: #FFFFFF;
+  --color-inset: #ECEAE3;
+  --color-ink: #111315;
+  --color-ink-secondary: #4D525B;
+  --color-ink-muted: #767B84;
+  --color-hairline: #E2DFD7;
+  --color-hairline-strong: #C9C4B8;
+
+  --color-pq: #0D7A56;
+  --color-pq-tint: #E9F6F0;
+  --color-pq-border: #B2DFCD;
+
+  --color-ops: #A16207;
+  --color-ops-tint: #FEF7E7;
+  --color-ops-border: #F2D79B;
+
+  --color-lock: #C83E2B;
+  --color-lock-tint: #FDF0EE;
+  --color-lock-border: #F0C2BC;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.editorial-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-hairline);
+  border-radius: 8px;
+}
+
+.btn-press {
+  transition: transform 90ms ease, background-color 140ms ease, border-color 140ms ease;
+}
+.btn-press:active {
+  transform: translateY(1px);
+}

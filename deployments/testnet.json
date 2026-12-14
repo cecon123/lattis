@@ -1,0 +1,118 @@
+{
+  "network": "testnet",
+  "protocolVersion": 30,
+  "rpcUrl": "https://soroban-testnet.stellar.org",
+  "networkPassphrase": "Test SDF Network ; September 2015",
+  "xlmSacId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "vaultContractId": "CA5GHFMYDIMVOE7TU66RHIDY7AA2QSSD4AKNXPY4BEVT3Y4YZ7MVBN3R",
+  "deployerPublic": "GC5A57T4IQPGPO2KEVLQV2ZAOLNI6YRJV5H5M2WAYX77KM5KSFL5LEBL",
+  "depositorPublic": "GCJS2QIHCQS3XD57V2OZGB37VXMCBDJVLYVMWYNXYV2ZO6AKJCY3SYEJ",
+  "recipientPublic": "GCE4ZPNX6RTU5ZQC6IOK3CSQC75XQLZW6UW7VMK3M3XOBI45XKSCRJB5",
+  "ed25519PubkeyHex": "5202dc045ed8d384d4d6dd3bc14d8d9ad78fe9218f600b8a6a93091c6ae01109",
+  "mldsa65PubkeyHex": "198b67bfd6ee800b86f6ba43795f0a5be729dfd23489b8be278f511795e72a85eec2bdbc3fa57dfc1c389fd729ed562585d13c8f729ee46f9b879e2f5cf71c56866eedffb8ca41ee1078333139c872711ae0728aa6b0b3dbcdbfb6359905a49cde3a7ae22336fcbc8a494e59f1f1d5ae7a38d158c26ad05166a2f2b5e689f1bcbed41b80911d99112c5c4ab80423801079a5dc12941724e106de2394fa368b60f020403c91ae7248a15a828ad44d17f5ccc0f7d27c1f669317becc334ac08041bf7e28bddb731161f68ab3061da1a71d4dec800da9ff96c0b6f7ebc896f895e8c8d309d5acc9030fb337f32e6e42a7d4746487653e3b768d2ea02f122fe0f3153268e3d8975e338788602f608c32f27bc57813a4eb5df7838d679cdd8beb44486a9b7370280ff522852c112625362479db13532f86a6bf8a458f26e1d1cb49f44d3d8a80bbbd4eeb461f6ad39583a4a2beaeeb4fcb6d4762b8b7e77a0c012bd3b089b38bb1da163798a5ba67e551ead85813202841753c80333bf406479a652d078bb23b2a2bc06c0ff800093485578d6e147499af1f5e68f1010573996dfc1a9f8bf08f3c7f153cae9ad3c125b8f0f60c21a1bc20614009bc9705dec3daed0602ebd01e4ae74cbc38070c95f943bc29ef3b8f6ce45fd2e2c3d9d28613ebcc662d8cd9dfb562a79f46b1021da839151aa9cd280bbe0558ddfdbb91aff5ff982ec455f9262ed4297c4f3d0e7251fc21f5ab5fdc2932b1b9c3b80196c575b0c3452efa94d98e1f9dc5dccf2d086bc25a79be2f0a3bb4fe52dc180bb49e2be056d94b1fe822c5af51ce4fa8b54fc38dbdfc784e48b2d81d4b031a6345889ebcad4405b2f028ae29a3b85bda6d2db166942381d9965d54476b03498893c8dfe1c27ff4b21582964cc9307f9e1927041d081df48e5be3d464bef79b1e053588c8e79d0f9df2b3d32c2c14b6013dde9572c1b6cc5ad29ebfe6202ffbd412ad995a30668ef7fe899b9322c163dfddc9b7d74c8f5c8b30f46ec58abf107c57b6e3f3b41d7592eff6cf48a9b7cda1427df5732d44784b4faf7726cf679271d884486bd4c0a539950482fb601c16425b2735f918853fdfb7ed89c171ca6d1f8bb9d0887a4f8ee0035a109ae012df88d370f01aca65f8b2f015b1acb14566ab8f748a628193a0829be98650c95905c9814a0dad616245f6b3f0b4521378ffc92557a0a9433c95588919f55b496b00fb9f85a0c8d53376e1fa9706ba4c29743362b1131dc2859558f9a41c4d8684dd96d89edd4091cd590dd77eac15266aa16afb31db14714d2d7fa0f1558510e543fc800c99f1ff155d5407afdbfd9456dd2d77d0da67a34234fe3697757cf6bf9a6aa432cefe8b2b5ddd35a4bb2fe1aa7d7366f5dc79f87050be3680939fa13032bd1ad87bcffc314aaa9c7ec04a5efcd47a82269260b599d033fedd92d1eb9a5a69745bf33800811065e983b10dbfa7831b3368d44977faf067f152d27ca0aa511b6feeb590897ea0e95072d650222b4d62e97401b2689a6b7e46974185ef0cb13a71373532ab9466e8c45f778d65109605fe013feef5fa8338f265efd9da82718887af65f18305d2bc59597d1bd2f6137843aae0f632593955ae598ccafcd01e8a8a447147426892a00a93e4af8a3738a2e0ab250b760c35fb2ae1217ff1cc1ab1ed471218c8956bfe434c1143edcf45cf96d044e1dd148b132f753bfd2d398f39110f159d9f59ed1e1c47a2f110964e2efdda31f32634dd0e1003cc7b6e62b59db25f9c8c45b578506da42eb900cb1f50c038a277912fff5cdb93d3f598896dd7b1a5a126f91147dca8af781f5469bd34b960656f9a0c4931781e1267e480371071f89e1b563bd4b8b0b74f836cd072b247b4fc3ff16be68024129daf08e81497ed7703fe41acbe0c844935c25e83bfba8bc21d19fea938986cf6c7126c973970e2dcdabd9e7299cd95280f3fe669c76fc4e59068f799079dea0e4da83288e18b8346f2d344bc718f2a750f2d76cd6c7a32d782e09211f96c706aea25792434d4cf3e1bba9e35141ea247199f55b9fdb60dc75f3268d63a3f2e20f7a3bdaaf07931243b4ce324dc44431fbee5b0772f4b2bb8cfea46ca225385d8612f06443788c15119b1692edecc6acd564f7ab2b4f62672816a52f07daff4cc6304792a40af9c961e0e4f204aeb5b9b2c1a799c06f4be3d91d510f4925022eccf7c8e4d63afb12e5e4eafdf1061ac8ff658de33e25a98e911aac4816857ed96d50544dc195ade5cec8b7e0f88cb973bf2ef1c4af43753894f55438e2d3e997ed27109eeb445c87a60bf86ac1e012d105abe2500fd15a4a4756767fcfb3ec1f9a37768e176b3896b9a0f520a7c3c0dc5b8fc8329ade2ec2d4a75c527b32712bbf3c4a365ce383f9c03712af1f45ec3bb3a8482b3fed72effc3502acebde8e30c0f9921d4c5f2c9e05eb90fc9b0e25f37c249565589e98b5dd160f43fdce110c4eadc9f4c9e77d637785ad3944bb45a66d8f8f046d8cb1f212cb9f451990fb888e7d168c9b776aff405e12d6941c974528bfbdadd65a4158bceb0f0bf6f9209c2c5476715524faf232d9097f4a72c1b2f825389ffcc2c76fab5378a4ea031649e3c9f8a78ad350983df3f42efd3e8a33ee53e3fcca1bf4004680356c22ecd3efe40b289b2ea9db1deb5dea9e89ea5b353b30eea668e2d3ed6cfc02f7c85fd421cab2f71af511adfd10fa072c6336158076c1f155822bf8af813003825",
+  "mldsaContext": "lattis:v1",
+  "policy": {
+    "ed25519TxLimitStroops": "100000000",
+    "ed25519WindowLimitStroops": "250000000",
+    "windowSecs": 3600,
+    "quantumOnly": false
+  },
+  "channels": [
+    {
+      "id": 1001,
+      "label": "Institutional RWA Settlement #1001",
+      "expectedXlm": 150,
+      "depositXlm": 150,
+      "wAddress": "WA5GHFMYDIMVOE7TU66RHIDY7AA2QSSD4AKNXPY4BEVT3Y4YZ7MVAAAAAAAAAAAD5EKLA"
+    },
+    {
+      "id": 2002,
+      "label": "APAC Stablecoin Payroll Reserve",
+      "expectedXlm": 200,
+      "depositXlm": 120,
+      "wAddress": "WA5GHFMYDIMVOE7TU66RHIDY7AA2QSSD4AKNXPY4BEVT3Y4YZ7MVAAAAAAAAAAAH2LUPW"
+    },
+    {
+      "id": 3003,
+      "label": "Partner Exchange Liquidity Desk",
+      "expectedXlm": 100,
+      "depositXlm": 80,
+      "wAddress": "WA5GHFMYDIMVOE7TU66RHIDY7AA2QSSD4AKNXPY4BEVT3Y4YZ7MVAAAAAAAAAAALXMFEG"
+    }
+  ],
+  "verifiedRejections": {
+    "ed25519OverLimit50Xlm": "HostError: Error(Auth, InvalidAction)",
+    "ed25519UnderLockdown1Xlm": "HostError: Error(Auth, InvalidAction)"
+  },
+  "transactions": [
+    {
+      "step": "register_channel_1001",
+      "auth": "ML-DSA-65",
+      "hash": "7f8e4abd366d687431da2d7712617b22036c424cd14e51e760da1471744fa3a1",
+      "ledger": 6240765
+    },
+    {
+      "step": "register_channel_2002",
+      "auth": "ML-DSA-65",
+      "hash": "548e39b375a355515799cc5ddc94a53628848f47fbd5fa8afa21f7f5f0867da9",
+      "ledger": 6240766
+    },
+    {
+      "step": "register_channel_3003",
+      "auth": "ML-DSA-65",
+      "hash": "1be436055055209c78ff8ce203ca588a0125b998aa48ffddfc0c1db99d9e99c4",
+      "ledger": 6240767
+    },
+    {
+      "step": "deposit_muxed_1001",
+      "auth": "Depositor (CAP-0084 W-address)",
+      "amountXlm": 150,
+      "wAddress": "WA5GHFMYDIMVOE7TU66RHIDY7AA2QSSD4AKNXPY4BEVT3Y4YZ7MVAAAAAAAAAAAD5EKLA",
+      "hash": "d9a9acf9b73ffea7258ea49e0f9b35c767f178fe8d6b7f8885b0840b6c7854e5",
+      "ledger": 6240768
+    },
+    {
+      "step": "deposit_muxed_2002",
+      "auth": "Depositor (CAP-0084 W-address)",
+      "amountXlm": 120,
+      "wAddress": "WA5GHFMYDIMVOE7TU66RHIDY7AA2QSSD4AKNXPY4BEVT3Y4YZ7MVAAAAAAAAAAAH2LUPW",
+      "hash": "268b7925de5889efb29e18ae7f6960ff5cfabfb834d8cb29e436d1c2528e60ca",
+      "ledger": 6240769
+    },
+    {
+      "step": "deposit_muxed_3003",
+      "auth": "Depositor (CAP-0084 W-address)",
+      "amountXlm": 80,
+      "wAddress": "WA5GHFMYDIMVOE7TU66RHIDY7AA2QSSD4AKNXPY4BEVT3Y4YZ7MVAAAAAAAAAAALXMFEG",
+      "hash": "b9e1ef0dbcad5a7ef6be32d8a34a2b0a0234a5e1efcbaf4836ef0c6e3a36535a",
+      "ledger": 6240770
+    },
+    {
+      "step": "payout_8xlm_ed25519",
+      "auth": "Ed25519",
+      "amountXlm": 8,
+      "hash": "b32c5a7b5019cb0150a6deb3ec3e90448c8769df1f3248bc0de604516b336978",
+      "ledger": 6240771
+    },
+    {
+      "step": "payout_50xlm_mldsa65",
+      "auth": "ML-DSA-65 (CAP-0087)",
+      "amountXlm": 50,
+      "hash": "9a8efc3c804f965939e976c2bdec0a2cec32d411a6cfdb1a4a682edb1b4eee6b",
+      "ledger": 6240772
+    },
+    {
+      "step": "quantum_lockdown_on",
+      "auth": "ML-DSA-65 (CAP-0087)",
+      "hash": "161c53aa1cae4f29b2eb5ec7af6d1c57c75960d08d23624ca9d7c2647dfcd12a",
+      "ledger": 6240773
+    },
+    {
+      "step": "quantum_lockdown_off",
+      "auth": "ML-DSA-65 (CAP-0087)",
+      "hash": "f439a74427caa9a8b7562caf7c84bf0adbb3980b450fc1840f780a04de664c25",
+      "ledger": 6240774
+    }
+  ],
+  "deployedAt": "2026-12-14T05:52:04.936Z"
+}
