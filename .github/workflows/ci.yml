@@ -16,8 +16,12 @@ jobs:
       - uses: Swatinem/rust-cache@v2
       - name: Run Soroban contract tests (CAP-0087 ML-DSA-65 & CAP-0084)
         run: cargo test
-      - name: Check wasm32v1-none release target compiles
-        run: cargo check --target wasm32v1-none --release
+      - name: Install stellar-cli v30.0.1 & build optimized Soroban WASM
+        run: |
+          curl -fsSL https://github.com/stellar/stellar-cli/releases/download/v30.0.1/stellar-cli-30.0.1-x86_64-unknown-linux-gnu.tar.gz | tar -xz -C /usr/local/bin stellar
+          stellar --version
+          stellar contract build --optimize
+          ls -lh target/wasm32v1-none/release/lattis_vault.wasm
 
   web-workbench:
     runs-on: ubuntu-latest
